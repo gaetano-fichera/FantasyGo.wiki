@@ -7,7 +7,7 @@
 **Pre-Condizioni**: Accesso a due entità che possono essere o Personaggio e Mostro o due Personaggi.     
 **Post-Condizioni**: La Battaglia termina designando un vincitore tra le due entità.    
 **Flusso Principale**     
-**Responsabilità del Sistema**      
+**Responsabilità del Sistema**:     
 Il Sistema avvia Battaglia.     
 Il Sistema calcola dei danni.      
 Il Sistema calcola il Vincente.
