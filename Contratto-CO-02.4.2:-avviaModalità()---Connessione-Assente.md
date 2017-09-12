@@ -3,7 +3,7 @@
 
   
     
-**Contratto CO2.4.2**: avviaModalità() - Connessione Assente    
+**Contratto CO/02.4.2**: avviaModalità() - Connessione Assente    
 **Operazione**: avviaModalità()    
 **Riferimenti**: **Caso d’Uso**: UC/02 ModalitàNearPvE   
 **Pre-Condizioni**: Un'istanza di regoleDiSoddisfazione è stata creata;   
