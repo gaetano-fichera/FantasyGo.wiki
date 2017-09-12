@@ -8,7 +8,7 @@
 **Pre-Condizioni**: Il Giocatore si trova in una zona di caccia.    
 **Post-Condizioni**: La Modalità Near PvE terminano. Il Personaggio raccoglie tutti i bottini ottenuti dalla eventuale vittoria di ogni Battaglia.     
                                                 **Flusso Principale**: 
-**Azione dell’attore **                                     **Responsabilità del Sistema**
+**Azione dell’attore**                                     **Responsabilità del Sistema**
 1. Il Giocatore arriva nella zona di caccia.    
 2. Il Giocatore seleziona la modalità Near PvE.      
 3. Il Giocatore imposta le regole di soddisfazione.      
