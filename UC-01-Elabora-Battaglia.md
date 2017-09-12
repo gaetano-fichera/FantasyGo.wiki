@@ -6,7 +6,7 @@
 **Parti Interessate e interessi**:**Giocatore**: Calcolo rapido e preciso dei danni inflitti e subiti durante ogni Battaglia, poiché ogni eventuale vittoria permette al proprio Personaggio di ottenere un bottino.    
 **Pre-Condizioni**: Accesso a due entità che possono essere o Personaggio e Mostro o due Personaggi.     
 **Post-Condizioni**: La Battaglia termina designando un vincitore tra le due entità.    
-**Flusso Principale **     
+**Flusso Principale**     
 **Responsabilità del Sistema**      
 Il Sistema avvia Battaglia.     
 Il Sistema calcola dei danni.      
