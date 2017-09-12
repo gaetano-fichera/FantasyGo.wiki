@@ -1,5 +1,3 @@
-  
-    
 **Contratto CO1**: ElaboraBattaglia()   
 **Operazione:** ElaboraBattaglia(Combattente : CombattenteA, Combattente : CombattenteB)   
 **Riferimenti**: **Caso d’Uso**: UC/01 Elabora Battaglia   
