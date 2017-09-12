@@ -1,4 +1,4 @@
-**Contratto CO2.4.1**: avviaModalità() - Regole Soddisfatte    
+**Contratto CO/02.4.1**: avviaModalità() - Regole Soddisfatte    
 **Operazione**: avviaModalità()   
 **Riferimenti**: **Caso d’Uso**: UC/02 ModalitàNearPvE      
 **Pre-Condizioni**: Un'istanza di regoleDiSoddisfazione è stata creata;   
