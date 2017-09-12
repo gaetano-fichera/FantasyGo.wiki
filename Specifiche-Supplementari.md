@@ -1,5 +1,6 @@
 **1.	Introduzione**
 Questo Documento contiene i requisiti di Fantasy Go non descritte nei casi d’uso
+
 **2.	Funzionalità**
 
 **2.1	Sicurezza **
