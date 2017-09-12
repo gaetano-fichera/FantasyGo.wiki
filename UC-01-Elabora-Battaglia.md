@@ -1,5 +1,5 @@
 
-**1. UC/01 Elabora Battaglia **     
+**1. UC/01 Elabora Battaglia**     
 **Portata**: Applicazione Fantasy Go     
 **Livello**: Obiettivo Sistema    
 **Attore Primario**: Sistema     
