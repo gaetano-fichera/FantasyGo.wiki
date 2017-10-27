@@ -1,1 +1,1 @@
-Welcome to the FantasyGo wiki!
+### ### Benvenuti nella Wiki di FantasyGo
